@@ -180,6 +180,14 @@ Use `research-lookup` to find:
 - Company financial reports
 - Academic studies
 
+When current X/Twitter signals would change the market read, use Hermes Tweet
+if it is installed and `XQUIK_API_KEY` is available. Treat public posts,
+account context, keywords, and competitor narratives as supporting evidence,
+then cross-check important claims with higher-authority sources. If Hermes
+Tweet is unavailable, note the missing live X/Twitter evidence and continue
+with the standard research sources. Keep this skill read-only: do not post,
+like, repost, follow, delete, or change account state.
+
 ---
 
 #### Chapter 3: Industry Drivers & Trends (5-6 pages)
@@ -902,4 +910,3 @@ Load these files for detailed guidance:
 ---
 
 Use this skill to create comprehensive, visually-rich market research reports that rival top consulting firm deliverables. The combination of deep research, structured frameworks, and extensive visualization produces documents that inform strategic decisions and demonstrate analytical rigor.
-
